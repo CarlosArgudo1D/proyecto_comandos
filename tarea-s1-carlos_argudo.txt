@@ -1,0 +1,31 @@
+    1  mkdir proyecto_comandos
+    2  [200~cd proyecto_comandos
+    3  cd proyecto_comandos
+    4  mkdir documentos imagenes scripts
+    5  ls
+    6  cd documentos
+    7  touch notas.txt
+    8  nano notas.txt
+    9  ls
+   10  nano notas.txt
+   11  nano notas.txt
+   12  cp notas.txt ../scripts/backup_notas.txt
+   13  mv ../scripts/backup_notas.txt ../imagenes/
+   14  touch resumen.txt
+   15  cat notas.txt > resumen.txt
+   16  echo "Línea adicional al resumen sin sobrescribir." >> resumen.txt
+   17  cd ..
+   18  cd imagenes
+   19  ls
+   20  cd ..
+   21  cd documentos
+   22  rm ../imagenes/backup_notas.txt
+   23  cd ..
+   24  cd imagenes
+   25  ls
+   26  rmdir ../imagenes
+   27  cd ..
+   28  ls
+   29  cd ..
+   30  cd proyecto_comandos
+   31  history > tarea-s1-carlos_argudo.txt
